@@ -1,0 +1,5 @@
+# Compiled Java files
+*.class
+
+# Word documents (optional – remove if required by instructor)
+*.docx
